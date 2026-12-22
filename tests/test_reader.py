@@ -23,7 +23,7 @@ from typing import Literal
 import pytest
 import yaml
 from pynxtools.dataconverter.convert import convert, get_reader
-from pynxtools.dataconverter.helpers import get_nxdl_root_and_path
+from pynxtools.nexus.utils import get_nxdl_root_and_path
 
 from pynxtools_apm.examples.get_file_from_archive_formats import get_file_from_zip
 

@@ -28,10 +28,8 @@ import flatdict as fd
 import pandas as pd
 from ifes_apt_tc_data_modeling import get_ifes_apt_tc_data_modeling_version
 from pynxtools.dataconverter.convert import convert
-from pynxtools.dataconverter.helpers import (
-    get_nxdl_root_and_path,
-    get_pynxtools_version,
-)
+from pynxtools.dataconverter.helpers import get_pynxtools_version
+from pynxtools.nexus.utils import get_nxdl_root_and_path
 
 from pynxtools_apm import get_pynxtools_apm_version
 from pynxtools_apm.utils.custom_logging import ISO8601Formatter
